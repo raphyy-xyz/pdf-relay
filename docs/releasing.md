@@ -1,6 +1,6 @@
 # Public release checklist
 
-Source preparation is not publication. No repository, domain, server or signing identity has been selected or modified.
+Source is published at `raphyy-xyz/pdf-relay` with the project owner's approval. Mac development builds are being prepared for the owner to test; a notarized public app release remains separate. No hosted service or signing identity has been selected.
 
 1. Choose the repository owner/name and final app identity. The working name and `org.pdfrelay.app` identifier are provisional.
 2. Review and retain the MIT license if it fits the intended release. Verify ownership of any future contributed assets.

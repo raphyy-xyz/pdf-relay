@@ -62,7 +62,7 @@ bash scripts/build-app.sh arm64
 bash scripts/build-app.sh x86_64
 ```
 
-The included GitHub workflow builds both architectures and saves build artifacts when run in your own repository. It has not been submitted to GitHub or run in this workspace. Before offering public downloads, complete the Mac acceptance checklist and Developer ID signing/notarization. Ad-hoc signing is not a substitute for a notarized public release. Do not disable Mac security protections to install a build.
+The [GitHub workflow](https://github.com/raphyy-xyz/pdf-relay/actions) builds both architectures and saves development build artifacts. Before offering a normal public app release, complete the Mac acceptance checklist and Developer ID signing/notarization. Ad-hoc signing is not a substitute for a notarized public release. Do not disable Mac security protections to install a build.
 
 ## Storage and privacy
 
@@ -83,4 +83,4 @@ See [product decisions](docs/product.md), [Mac acceptance checks](docs/mac-accep
 
 ## Open-source release
 
-The source is prepared for an MIT release. No repository has been created or published, and no server was changed. The provisional bundle identifier is `org.pdfrelay.app`; choose an identifier controlled by the eventual publisher before signing a public release. See [release checklist](docs/releasing.md).
+The source is available under MIT at [raphyy-xyz/pdf-relay](https://github.com/raphyy-xyz/pdf-relay). No hosted service is required. The provisional bundle identifier is `org.pdfrelay.app`; choose an identifier controlled by the eventual publisher before signing a public release. See [release checklist](docs/releasing.md).
