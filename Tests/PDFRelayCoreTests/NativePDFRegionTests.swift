@@ -27,6 +27,10 @@ final class NativePDFRegionTests: XCTestCase {
     }
     func testOutsideRegionDoesNotCreateAnImage() throws {
         let image = NSImage(size: NSSize(width: 100, height: 100))
+        image.lockFocus()
+        NSColor.white.setFill()
+        NSRect(x: 0, y: 0, width: 100, height: 100).fill()
+        image.unlockFocus()
         let page = try XCTUnwrap(PDFPage(image: image))
         XCTAssertNil(PDFRegionRenderer.image(page: page, region: CGRect(x: -200, y: -200, width: 20, height: 20)))
     }
