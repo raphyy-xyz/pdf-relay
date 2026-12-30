@@ -1,0 +1,22 @@
+name: macOS build and tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test and build Apple silicon app
+        run: bash scripts/build-app.sh arm64
+      - name: Build Intel app
+        run: bash scripts/build-app.sh x86_64
+      - uses: actions/upload-artifact@v6
+        with:
+          name: PDF-Relay-Mac-builds
+          path: |
+            dist/PDF-Relay-*.zip
+            dist/PDF-Relay-*.dmg
+          if-no-files-found: error
